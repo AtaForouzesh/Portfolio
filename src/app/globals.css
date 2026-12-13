@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-pitch-black: #000000;
+  --color-cyber-blue: #0f6292;
+  --color-matrix-green: #16ff00;
+  --color-cyber-yellow: #ffed00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background-color: var(--color-pitch-black);
+  color: white;
+}
