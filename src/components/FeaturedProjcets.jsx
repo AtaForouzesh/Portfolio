@@ -165,6 +165,35 @@ const FeaturedProjects = () => {
                   </div>
                 </div>
               )}
+              {filter === "architecture-stack" && (
+                <div className="flex flex-col items-start gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="text-cyber-yellow rounded-md bg-[#0f629266] px-2 py-1 text-sm font-medium">
+                      01
+                    </span>
+                    <p className="text-sm font-medium text-gray-300/90">
+                      Component-Driven Frontend Architecture (React / Next.js)
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-cyber-yellow rounded-md bg-[#0f629266] px-2 py-1 text-sm font-medium">
+                      02
+                    </span>
+                    <p className="text-sm font-medium text-gray-300/90">
+                      Custom Responsive Styling System with TailwindCSS & Modern
+                      CSS
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-cyber-yellow rounded-md bg-[#0f629266] px-2 py-1 text-sm font-medium">
+                      03
+                    </span>
+                    <p className="text-sm font-medium text-gray-300/90">
+                      Component-Driven Frontend Architecture (React / Next.js)
+                    </p>
+                  </div>
+                </div>
+              )}
             </div>
             <div className="mt-7 flex flex-wrap items-center gap-1.5">
               <LanguagesField>React</LanguagesField>

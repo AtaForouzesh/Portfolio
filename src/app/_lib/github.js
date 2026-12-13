@@ -3,6 +3,7 @@ const AI_KEYWORDS = [
   "machine-learning",
   "deep-learning",
   "opencv",
+  "cv",
   "computer-vision",
   "ml",
   "neural-network",
@@ -36,7 +37,17 @@ const getCategory = (repo) => {
   if (["python", "jupyter notebook", "c++"].includes(lang)) {
     return "ai";
   }
-  if (["javascript", "react", "html", "css"].includes(lang)) {
+  if (
+    [
+      "javascript",
+      "react",
+      "html",
+      "css",
+      "next.js",
+      "typescript",
+      "tailwindcss",
+    ].includes(lang)
+  ) {
     return "web";
   }
   return "other";
@@ -62,7 +73,7 @@ export const getGithubRepos = async () => {
   const repos = await res.json();
   //   console.log(repos);
   return repos
-    .filter((repo) => !repo.fork && repo.name !== "AtaForouzesh")
+    .filter((repo) => repo.name !== "AtaForouzesh")
     .map((repo) => ({
       id: repo.id,
       title: repo.name,
