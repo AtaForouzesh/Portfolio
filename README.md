@@ -2,7 +2,7 @@
 
 A modern, cyber/neon-themed developer portfolio built with **Next.js (App Router)** and **Tailwind CSS**. It showcases my work across Front-End Engineering, 3D Web, and AI / Computer Vision, featuring **live GitHub repository syncing**, **on-demand cache revalidation**, and **real-time search & filtering**.
 
-> 🔗 **Live Site:** [your-portfolio-url.netlify.app](https://your-portfolio-url.netlify.app)
+> 🔗 **Live Site:** [ataforouzesh.vercel.app](https://ataforouzesh.vercel.app)
 
 ![Portfolio Preview](./public/preview.png)
 
@@ -60,7 +60,7 @@ A modern, cyber/neon-themed developer portfolio built with **Next.js (App Router
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/AtaForouzesh/your-repo-name.git](https://github.com/AtaForouzesh/your-repo-name.git)
+git clone [https://github.com/AtaForouzesh/Portfolio.git](https://github.com/AtaForouzesh/Portfolio.git)
 cd your-repo-name
 ```
 
@@ -101,5 +101,4 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to view the 
 
 - **GitHub:** [@AtaForouzesh](https://github.com/AtaForouzesh)
 - **Featured Project (Aquea):** [aquea.netlify.app](https://aquea.netlify.app/)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your Email]
+- **Email:** [revteriun@gmail.com](mailto:revteriun@gmail.com)
