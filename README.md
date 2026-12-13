@@ -61,7 +61,7 @@ A modern, cyber/neon-themed developer portfolio built with **Next.js (App Router
 
 ```bash
 git clone [https://github.com/AtaForouzesh/Portfolio.git](https://github.com/AtaForouzesh/Portfolio.git)
-cd your-repo-name
+cd Portfolio
 ```
 
 ### 2. Install Dependencies
